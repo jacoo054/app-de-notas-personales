@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: rgb(243, 240, 240);
+    margin: 0;
+    padding: 40px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+h1{
+    text-align: center;
+    
+}
+
+
+.form-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.form-card input,
+.form-card textarea{
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #b3b0b0;
+    font-size: 16px;
+}
+
+.form-card textarea{
+    height: 120px;
+}
+
+.form-card button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(75, 75, 233);
+}
+.notes-grid{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.note{
+    width: 260px;
+    padding: 20px;
+    border-radius: 12px;
+}
+.note h3{
+    margin-top: 0;
+}
+
+.note p{
+    margin-bottom: 20px;
+}
+
+.important{
+    background-color: rgb(255, 255, 106);
+}
+
+.normal{
+    background-color: #c7b4b4;
+}
+
+
+
